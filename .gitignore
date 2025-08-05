@@ -205,3 +205,8 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+# .gitignore
+.env
+*.log
+__pycache__/
+*.pyc
